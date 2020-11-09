@@ -27,4 +27,4 @@ The Game Loop is stored in a function called **GameLoop()**. This contains _all_
            break;
 ``}
 
-I did this to make it so the Arduboy is only ever drawing one scene at once. To transition through scenes you use **Left_sceneTransition, Right_sceneTransition , Up_sceneTransition, and Down_sceneTransition** _Note: I did make a typo in the code _
+I did this to make it so the Arduboy is only ever drawing one scene at once. To transition through scenes you use **Left_sceneTransition, Right_sceneTransition , Up_sceneTransition, and Down_sceneTransition** and then statw the scene id your transitioning into in the argument Note: I did make a typo in the code. 
